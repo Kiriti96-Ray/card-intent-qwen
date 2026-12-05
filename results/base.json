@@ -94,5 +94,11 @@
       "card_payment_fee_charged": 7,
       "declined_card_payment": 1
     }
+  },
+  "decoding": {
+    "repetition_penalty": 1.1,
+    "do_sample": false,
+    "max_new_tokens": 16,
+    "batch_size": 16
   }
 }
