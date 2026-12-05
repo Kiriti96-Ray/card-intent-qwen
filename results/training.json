@@ -1,0 +1,24 @@
+{
+  "epochs": 2,
+  "batch_size": 8,
+  "lr": 0.0002,
+  "seed": 42,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "trainable": 540672,
+  "total_with_adapter": 494573440,
+  "base_parameters": 494032768,
+  "steps": 148,
+  "train_validation_seconds": 18.567460375023074,
+  "epochs_history": [
+    {
+      "epoch": 1,
+      "validation_token_loss": 0.13472914292600635
+    },
+    {
+      "epoch": 2,
+      "validation_token_loss": 0.08863440372449093
+    }
+  ],
+  "selected_epoch": 2
+}
